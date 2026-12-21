@@ -1,0 +1,101 @@
+{
+  "summary": {
+    "student_count": 5,
+    "class_average": 74.1,
+    "grade_distribution": {
+      "A": 1,
+      "C": 1,
+      "A+": 1,
+      "F": 1,
+      "B": 1
+    },
+    "topper": "Meera Nair"
+  },
+  "students": [
+    {
+      "id": 1,
+      "name": "Asha Rao",
+      "marks": {
+        "math": 88.0,
+        "science": 92.0,
+        "english": 79.0,
+        "history": 85.0
+      },
+      "total": 344.0,
+      "average": 86.0,
+      "grade": "A",
+      "best_subject": "science",
+      "email": "Sincere@april.biz",
+      "city": "Gwenborough",
+      "club": "Romaguera-Crona"
+    },
+    {
+      "id": 2,
+      "name": "Vikram Singh",
+      "marks": {
+        "math": 67.0,
+        "science": 58.0,
+        "english": 72.0,
+        "history": 64.0
+      },
+      "total": 261.0,
+      "average": 65.25,
+      "grade": "C",
+      "best_subject": "english",
+      "email": "Shanna@melissa.tv",
+      "city": "Wisokyburgh",
+      "club": "Deckow-Crist"
+    },
+    {
+      "id": 3,
+      "name": "Meera Nair",
+      "marks": {
+        "math": 95.0,
+        "science": 98.0,
+        "english": 91.0,
+        "history": 89.0
+      },
+      "total": 373.0,
+      "average": 93.25,
+      "grade": "A+",
+      "best_subject": "science",
+      "email": "Nathan@yesenia.net",
+      "city": "McKenziehaven",
+      "club": "Romaguera-Jacobson"
+    },
+    {
+      "id": 4,
+      "name": "Rohan Das",
+      "marks": {
+        "math": 45.0,
+        "science": 52.0,
+        "english": 48.0,
+        "history": 40.0
+      },
+      "total": 185.0,
+      "average": 46.25,
+      "grade": "F",
+      "best_subject": "science",
+      "email": "Julianne.OConner@kory.org",
+      "city": "South Elvis",
+      "club": "Robel-Corkery"
+    },
+    {
+      "id": 5,
+      "name": "Priya Iyer",
+      "marks": {
+        "math": 76.0,
+        "science": 81.0,
+        "english": 84.0,
+        "history": 78.0
+      },
+      "total": 319.0,
+      "average": 79.75,
+      "grade": "B",
+      "best_subject": "english",
+      "email": "Lucio_Hettinger@annie.ca",
+      "city": "Roscoeview",
+      "club": "Keebler LLC"
+    }
+  ]
+}

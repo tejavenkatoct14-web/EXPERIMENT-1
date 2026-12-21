@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "email": "asha@example.com",
+    "address": {"city": "Hyderabad"},
+    "company": {"name": "ABC Club"}
+  },
+  {
+    "id": 2,
+    "email": "vikram@example.com",
+    "address": {"city": "Delhi"},
+    "company": {"name": "XYZ Club"}
+  },
+  {
+    "id": 3,
+    "email": "meera@example.com",
+    "address": {"city": "Mumbai"},
+    "company": {"name": "PQR Club"}
+  },
+  {
+    "id": 4,
+    "email": "rohan@example.com",
+    "address": {"city": "Chennai"},
+    "company": {"name": "LMN Club"}
+  },
+  {
+    "id": 5,
+    "email": "priya@example.com",
+    "address": {"city": "Bangalore"},
+    "company": {"name": "DEF Club"}
+  }
+]
